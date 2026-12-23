@@ -1,4 +1,4 @@
 class AuthEntity {
-  String? username;
+  String? account;
   String? password;
 }

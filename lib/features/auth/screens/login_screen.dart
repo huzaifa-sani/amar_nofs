@@ -76,7 +76,7 @@ class LoginScreen extends StatelessWidget {
                           color: colors.tEXT_subDark,
                           size: 20.w,
                         ),
-                        onSaved: (value, controller) => entity.username = value,
+                        onSaved: (value, controller) => entity.account = value,
                       ),
                       16.height,
 
@@ -119,6 +119,7 @@ class LoginScreen extends StatelessWidget {
                           ),
                         ),
                       ),
+                      
                       20.height,
 
                       // Login Button
@@ -135,7 +136,7 @@ class LoginScreen extends StatelessWidget {
                             onTap: () {
                               if (formKey.validateAndSave()) {
                                 ckAuth.signIn(
-                                  username: entity.username ?? '',
+                                  account: entity.account ?? '',
                                   password: entity.password ?? '',
                                 );
                               }

@@ -79,11 +79,11 @@ mixin AuthConfig on CoreKitConfig {
       },
       onAuthenticated: () {
         ckApiDebug('authenticated');
-        appRouter.replaceAll([HomeRoute()]);
+        appRouter.replaceAll([const MainShellRoute()]);
       },
       showLogin: () {
         ckApiDebug('showLogin');
-        appRouter.replaceAll([LoginRoute()]);
+        appRouter.replaceAll([const MainShellRoute()]);
       },
     );
   }

@@ -45,10 +45,16 @@ class AppRouter extends RootStackRouter {
   @override
   List<AutoRoute> get routes => [
     AutoRoute(page: SplashRoute.page, initial: true),
+    AutoRoute(page: MainShellRoute.page),
     AutoRoute(page: HomeRoute.page),
     AutoRoute(page: LoginRoute.page),
     AutoRoute(page: SignUpRoute.page),
     AutoRoute(page: ResetPasswordRoute.page),
     AutoRoute(page: InfoRoute.page),
+    AutoRoute(page: QiblaRoute.page),
+    AutoRoute(page: QuranRoute.page),
+    AutoRoute(page: DuaRoute.page),
+    AutoRoute(page: CalendarRoute.page),
+    AutoRoute(page: AsmaRoute.page),
   ];
 }

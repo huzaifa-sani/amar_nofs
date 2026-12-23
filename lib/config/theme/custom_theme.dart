@@ -14,11 +14,14 @@ TextTheme baseTextTheme(ThemeColor appColor) =>
       bodyColor: appColor.tEXT_white,
     );
 
-ThemeData commonThemeData(ThemeColor appColor) => ThemeData(
+ThemeData commonThemeData(ThemeColor appColor) {
+  final isDark = appColor.background.computeLuminance() < 0.4;
+  final brightness = isDark ? Brightness.dark : Brightness.light;
+  return ThemeData(
   useMaterial3: true,
   scaffoldBackgroundColor: appColor.background,
   textTheme: baseTextTheme(appColor),
-  brightness: Brightness.light,
+  brightness: brightness,
   textButtonTheme: TextButtonThemeData(
     style: TextButton.styleFrom(
       foregroundColor:
@@ -68,8 +71,9 @@ ThemeData commonThemeData(ThemeColor appColor) => ThemeData(
   appBarTheme: const AppBarTheme(surfaceTintColor: Colors.transparent),
   colorScheme: ColorScheme.fromSeed(
     seedColor: appColor.pRIMARY_brandClr,
+    brightness: brightness,
     primary: appColor.pRIMARY_brandClr, // button, Snackbar Info
-    onPrimary: appColor.tEXT_white, // text on button
+    onPrimary: Colors.white, // text on button
     secondary: appColor.tEXT_sub, // unselected radio
     surface: appColor.bACKGROUND_darkCard, //card color, SnackBar Background
     onSurface: appColor.tEXT_white, //text on card
@@ -151,4 +155,5 @@ ThemeData commonThemeData(ThemeColor appColor) => ThemeData(
       ),
     ),
   ),
-);
+  );
+}

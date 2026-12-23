@@ -102,32 +102,32 @@ class ThemeColor extends ThemeExtension<ThemeColor> {
 
   // ── Light ─────────────────────────────────────────────────────────────────
   static const ThemeColor light = ThemeColor(
-    background: Color(0xFFFFFFFF),
+    background: Color(0xFFF6F3EC),
     bACKGROUND_card: Color(0xFFFFFFFF),
-    bACKGROUND_clickableBorder: Color.fromARGB(255, 196, 205, 216),
-    bACKGROUND_darkCard: Color(0xFFF8FAF9),
-    bACKGROUND_darkCardBoarder: Color(0xFFE2E8F0),
-    bACKGROUND_darkPage: Color(0xFFE5E7EB), // grey.shade200
-    bACKGROUND_page: Color(0xFFFFFFFF),
-    border_divider: Color(0xFFE5E7EB),
+    bACKGROUND_clickableBorder: Color(0xFFE6E1D6),
+    bACKGROUND_darkCard: Color(0xFFF3F0E8),
+    bACKGROUND_darkCardBoarder: Color(0xFFE7E2D8),
+    bACKGROUND_darkPage: Color(0xFFF6F3EC),
+    bACKGROUND_page: Color(0xFFF6F3EC),
+    border_divider: Color(0xFFE7E2D8),
     iconBorder: Color(0xFF4B5563),
-    lightYellow: Color.fromARGB(255, 255, 208, 0),
-    pRIMARY_brandClr: Color(0xFF184F3A),
-    pRIMARY_priLight: Color(0xFFF9FAFB), // grey.shade50
-    pRIMARY_priMedium: Color(0xFFD1D5DB), // grey.shade300
+    lightYellow: Color(0xFFFFF4CC),
+    pRIMARY_brandClr: Color(0xFF0F6B4C),
+    pRIMARY_priLight: Color(0xFFE7F3ED),
+    pRIMARY_priMedium: Color(0xFFD7E8DF),
     pRIMARY_priSoft: Color(0xFF6FAE97),
     ratingPremiumTags_goldAccent: Color(0xFFC8A951),
     sTATUS_error: Color(0xFFE05A5A),
     sTATUS_info: Color(0xFF2F80ED),
-    sTATUS_success: Color(0xFF2E7D32),
-    sTATUS_warning: Color(0xFFF6B93B),
+    sTATUS_success: Color(0xFF0F6B4C),
+    sTATUS_warning: Color(0xFFE07A2F),
     socialLinksShareBTN_skyBlue: Color(0xFF3A7CA5),
     successVerifiedPositivestats_freshGrass: Color(0xFF4CAF50),
-    tEXT_dark: Color(0xFF1F2937),
-    tEXT_sub: Color(0xFF4B5563),
-    tEXT_subDark: Color(0xFF6B7280),
-    tEXT_white: Color(0xFF1F2937),
-    navActiveColor: Color(0xFF184F3A),
+    tEXT_dark: Color(0xFF1C1917),
+    tEXT_sub: Color(0xFF6B6560),
+    tEXT_subDark: Color(0xFF8A847C),
+    tEXT_white: Color(0xFF1C1917),
+    navActiveColor: Color(0xFF0F6B4C),
   );
 
   @override
