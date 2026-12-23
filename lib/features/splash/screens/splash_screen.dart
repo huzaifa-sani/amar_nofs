@@ -2,7 +2,8 @@ import 'package:auto_route/annotations.dart';
 import 'package:core_kit/core_kit_internal.dart';
 import 'package:cubit_template/config/bloc/cubit_scope.dart';
 import 'package:cubit_template/config/color/app_color.dart';
-import 'package:cubit_template/features/auth/widgets/app_screen_layout.dart'; 
+import 'package:cubit_template/core/constants/app_constants.dart';
+import 'package:cubit_template/core/widgets/dotted_page_background.dart';
 import 'package:cubit_template/features/splash/cubit/splash_cubit.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,82 +15,56 @@ class SplashScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = context.colors;
 
-    return AppScreenLayout(
-      useSafeArea: false,
-      padding: EdgeInsets.zero,
-      body: CubitScope(
-        create: () => SplashCubit()..init(),
-        builder: (context, cubit, state) {
-          return Center(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                // Stylized premium brand logo
-                Container(
-                  padding: EdgeInsets.all(24.w),
-                  decoration: BoxDecoration(
-                    color: colors.bACKGROUND_darkCard,
-                    shape: BoxShape.circle,
-                    border: Border.all(
-                      color: colors.ratingPremiumTags_goldAccent,
-                      width: 2,
+    return Scaffold(
+      body: DottedPageBackground(
+        child: CubitScope(
+          create: () => SplashCubit()..init(),
+          builder: (context, cubit, state) {
+            return Center(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Container(
+                    width: 88.w,
+                    height: 88.w,
+                    decoration: BoxDecoration(
+                      color: colors.pRIMARY_brandClr,
+                      borderRadius: BorderRadius.circular(24.r),
                     ),
-                    boxShadow: [
-                      BoxShadow(
-                        color: colors.ratingPremiumTags_goldAccent.withValues(
-                          alpha: 0.2,
-                        ),
-                        blurRadius: 20,
-                        spreadRadius: 5,
-                      ),
-                    ],
+                    child: Icon(
+                      Icons.mosque_rounded,
+                      size: 42.w,
+                      color: Colors.white,
+                    ),
                   ),
-                  child: Icon(
-                    Icons.auto_awesome,
-                    size: 60.w,
-                    color: colors.ratingPremiumTags_goldAccent,
+                  20.height,
+                  CkText(
+                    text: AppConstants.appName,
+                    fontSize: 28,
+                    fontWeight: FontWeight.w800,
+                    textColor: colors.tEXT_dark,
                   ),
-                ),
-                40.height,
-                // App Name
-                CkText(
-                  text: 'COREKIT EXAMPLE',
-                  fontSize: 28,
-                  fontWeight: FontWeight.w800,
-                  textColor: colors.tEXT_white,
-                  gradient: LinearGradient(
-                    colors: [
-                      colors.tEXT_white,
-                      colors.ratingPremiumTags_goldAccent,
-                    ],
-                  ),
-                ),
-                8.height,
-                Padding(
-                  padding: EdgeInsets.symmetric(horizontal: 40.w),
-                  child: CkText(
-                    text:
-                        'A Flutter package bundling production-ready UI widgets, responsive layout helpers, Dio-based networking, secure storage, and authentication.',
+                  8.height,
+                  CkText(
+                    text: 'নামাজ, তাসবিহ, সিরাহ ও দৈনন্দিন আমল',
                     fontSize: 13,
-                    isDescription: true,
-                    fontWeight: FontWeight.w400,
-                    textColor: colors.tEXT_subDark,
+                    textColor: colors.tEXT_sub,
                   ),
-                ),
-                60.height,
-                if (state)
-                  SizedBox(
-                    width: 32.w,
-                    height: 32.h,
-                    child: CircularProgressIndicator(
-                      color: colors.ratingPremiumTags_goldAccent,
-                      strokeWidth: 2.5,
+                  40.height,
+                  if (state)
+                    SizedBox(
+                      width: 28.w,
+                      height: 28.w,
+                      child: CircularProgressIndicator(
+                        color: colors.pRIMARY_brandClr,
+                        strokeWidth: 2.4,
+                      ),
                     ),
-                  ),
-              ],
-            ),
-          );
-        },
+                ],
+              ),
+            );
+          },
+        ),
       ),
     );
   }

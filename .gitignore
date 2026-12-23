@@ -12,8 +12,6 @@
 .swiftpm/
 
 # Environment & Secrets
-.env
-.env.*
 *.env
 !.env.example
 
@@ -73,3 +71,5 @@ branch_structure.json
 
 # FVM Version Cache
 .fvm/
+config.bat
+node_modules
