@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.example.cubit_template"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
